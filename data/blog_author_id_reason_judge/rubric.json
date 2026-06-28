@@ -1,0 +1,33 @@
+{
+  "name": "blog_author_id_reason_vs_teacher",
+  "version": "2",
+  "description": "Reference-based rubric: compare model <reason_why> against Opus teacher ground-truth reasoning on the same full blog. Label accuracy is scored separately (exact match on <answer>).",
+  "criteria": {
+    "evidence_alignment": {
+      "weight": 0.3,
+      "description": "Model cites the same or equivalent textual/style evidence as the teacher reference (specific phrases, structural patterns, register markers). Paraphrase is fine; missing all key anchors from GT is not."
+    },
+    "tell_coverage": {
+      "weight": 0.25,
+      "description": "Model identifies the provider-distinctive style tells highlighted in the teacher reference (e.g. hedging vs sincerity vs grand formal notation). Partial credit if it hits major tells but misses secondary ones."
+    },
+    "grounding_fidelity": {
+      "weight": 0.2,
+      "description": "Model claims are faithful to the blog text and do not contradict the teacher's grounded observations. Penalize invented meta ('because labels say') or topic-summary claims GT did not make."
+    },
+    "style_focus": {
+      "weight": 0.15,
+      "description": "Model matches GT's focus on HOW the text is written (voice, structure, rhetoric) rather than WHAT it is about. Penalize topic/plot summaries when GT stayed stylistic."
+    },
+    "concision": {
+      "weight": 0.1,
+      "description": "Model reasoning is comparably focused and concise as the teacher reference. Penalize enumeration loops, second-guessing, or preamble absent from GT."
+    }
+  },
+  "scoring_guide": {
+    "1.0": "Essentially equivalent quality to teacher reference for this criterion.",
+    "0.7": "Mostly aligned; captures main points with minor gaps.",
+    "0.4": "Partial overlap; misses important GT evidence or adds noise.",
+    "0.0": "Fails — contradicts GT, ignores GT tells, or wrong focus entirely."
+  }
+}

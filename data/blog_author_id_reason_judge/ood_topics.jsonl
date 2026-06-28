@@ -1,0 +1,100 @@
+{"category": "stem", "topic": "topological insulators and the physics of protected edge states", "length": "long", "slug": "topological-insulators-and-the-physics-of-protected-edge-states"}
+{"category": "stem", "topic": "the riemann hypothesis and the distribution of primes", "length": "long", "slug": "the-riemann-hypothesis-and-the-distribution-of-primes"}
+{"category": "stem", "topic": "catalysis, enzymes, and the chemistry of lowering barriers", "length": "short", "slug": "catalysis-enzymes-and-the-chemistry-of-lowering-barriers"}
+{"category": "stem", "topic": "the three-body problem and the limits of predictability", "length": "short", "slug": "the-three-body-problem-and-the-limits-of-predictability"}
+{"category": "stem", "topic": "superconductivity and the search for room-temperature materials", "length": "long", "slug": "superconductivity-and-the-search-for-room-temperature-materials"}
+{"category": "stem", "topic": "entropy, information, and the arrow of time", "length": "long", "slug": "entropy-information-and-the-arrow-of-time"}
+{"category": "stem", "topic": "crispr, gene drives, and the engineering of inheritance", "length": "short", "slug": "crispr-gene-drives-and-the-engineering-of-inheritance"}
+{"category": "stem", "topic": "the standard model and the hunt for physics beyond it", "length": "long", "slug": "the-standard-model-and-the-hunt-for-physics-beyond-it"}
+{"category": "stem", "topic": "fluid turbulence and the last unsolved problem of classical physics", "length": "short", "slug": "fluid-turbulence-and-the-last-unsolved-problem-of-classical-physics"}
+{"category": "philosophy", "topic": "personal identity and the ship of theseus across a lifetime", "length": "short", "slug": "personal-identity-and-the-ship-of-theseus-across-a-lifetime"}
+{"category": "philosophy", "topic": "moral luck and the contingency of blame", "length": "long", "slug": "moral-luck-and-the-contingency-of-blame"}
+{"category": "philosophy", "topic": "free will, determinism, and the compatibilist wager", "length": "short", "slug": "free-will-determinism-and-the-compatibilist-wager"}
+{"category": "philosophy", "topic": "the trolley problem and the architecture of moral intuition", "length": "short", "slug": "the-trolley-problem-and-the-architecture-of-moral-intuition"}
+{"category": "philosophy", "topic": "phenomenology and the structure of lived experience", "length": "long", "slug": "phenomenology-and-the-structure-of-lived-experience"}
+{"category": "philosophy", "topic": "virtue ethics and the recovery of character", "length": "short", "slug": "virtue-ethics-and-the-recovery-of-character"}
+{"category": "philosophy", "topic": "the is-ought gap and the foundations of normativity", "length": "long", "slug": "the-is-ought-gap-and-the-foundations-of-normativity"}
+{"category": "history", "topic": "the columbian exchange and the remaking of global ecology", "length": "long", "slug": "the-columbian-exchange-and-the-remaking-of-global-ecology"}
+{"category": "history", "topic": "the printing press and the acceleration of dissent", "length": "short", "slug": "the-printing-press-and-the-acceleration-of-dissent"}
+{"category": "history", "topic": "the haitian revolution and the limits of enlightenment liberty", "length": "long", "slug": "the-haitian-revolution-and-the-limits-of-enlightenment-liberty"}
+{"category": "history", "topic": "the meiji restoration and the compression of modernization", "length": "short", "slug": "the-meiji-restoration-and-the-compression-of-modernization"}
+{"category": "history", "topic": "the bronze age collapse and systems failure in antiquity", "length": "long", "slug": "the-bronze-age-collapse-and-systems-failure-in-antiquity"}
+{"category": "history", "topic": "the enclosure movement and the making of private land", "length": "short", "slug": "the-enclosure-movement-and-the-making-of-private-land"}
+{"category": "history", "topic": "the congress of vienna and the engineering of balance", "length": "short", "slug": "the-congress-of-vienna-and-the-engineering-of-balance"}
+{"category": "history", "topic": "the transatlantic telegraph and the annihilation of distance", "length": "long", "slug": "the-transatlantic-telegraph-and-the-annihilation-of-distance"}
+{"category": "politics", "topic": "federalism and the distribution of sovereign power", "length": "short", "slug": "federalism-and-the-distribution-of-sovereign-power"}
+{"category": "politics", "topic": "populism and the rhetoric of the betrayed people", "length": "long", "slug": "populism-and-the-rhetoric-of-the-betrayed-people"}
+{"category": "politics", "topic": "electoral systems and the manufacture of majorities", "length": "short", "slug": "electoral-systems-and-the-manufacture-of-majorities"}
+{"category": "politics", "topic": "the security dilemma and the tragedy of great power politics", "length": "long", "slug": "the-security-dilemma-and-the-tragedy-of-great-power-politics"}
+{"category": "politics", "topic": "civil disobedience and the legitimacy of breaking the law", "length": "short", "slug": "civil-disobedience-and-the-legitimacy-of-breaking-the-law"}
+{"category": "politics", "topic": "nationalism, imagined communities, and the invention of belonging", "length": "long", "slug": "nationalism-imagined-communities-and-the-invention-of-belonging"}
+{"category": "deep-learning-ai", "topic": "mixture-of-experts and the economics of conditional computation", "length": "long", "slug": "mixture-of-experts-and-the-economics-of-conditional-computation"}
+{"category": "deep-learning-ai", "topic": "reinforcement learning from human feedback and reward hacking", "length": "long", "slug": "reinforcement-learning-from-human-feedback-and-reward-hacking"}
+{"category": "deep-learning-ai", "topic": "diffusion models and the mathematics of iterative denoising", "length": "long", "slug": "diffusion-models-and-the-mathematics-of-iterative-denoising"}
+{"category": "deep-learning-ai", "topic": "mechanistic interpretability and the search for circuits", "length": "long", "slug": "mechanistic-interpretability-and-the-search-for-circuits"}
+{"category": "deep-learning-ai", "topic": "grokking and the late emergence of generalization", "length": "short", "slug": "grokking-and-the-late-emergence-of-generalization"}
+{"category": "deep-learning-ai", "topic": "retrieval-augmented generation and the externalization of memory", "length": "short", "slug": "retrieval-augmented-generation-and-the-externalization-of-memory"}
+{"category": "deep-learning-ai", "topic": "scaling laws and the predictability of model performance", "length": "long", "slug": "scaling-laws-and-the-predictability-of-model-performance"}
+{"category": "deep-learning-ai", "topic": "in-context learning and the emergence of meta-optimization", "length": "short", "slug": "in-context-learning-and-the-emergence-of-meta-optimization"}
+{"category": "psychology-and-behavior", "topic": "the marshmallow test and the myth of delayed gratification", "length": "short", "slug": "the-marshmallow-test-and-the-myth-of-delayed-gratification"}
+{"category": "psychology-and-behavior", "topic": "attachment theory and the templates of adult love", "length": "long", "slug": "attachment-theory-and-the-templates-of-adult-love"}
+{"category": "psychology-and-behavior", "topic": "flow states and the psychology of optimal experience", "length": "short", "slug": "flow-states-and-the-psychology-of-optimal-experience"}
+{"category": "psychology-and-behavior", "topic": "learned helplessness and the architecture of despair", "length": "long", "slug": "learned-helplessness-and-the-architecture-of-despair"}
+{"category": "psychology-and-behavior", "topic": "the bystander effect and the diffusion of responsibility", "length": "short", "slug": "the-bystander-effect-and-the-diffusion-of-responsibility"}
+{"category": "psychology-and-behavior", "topic": "the dunning-kruger effect and the calibration of self-knowledge", "length": "long", "slug": "the-dunning-kruger-effect-and-the-calibration-of-self-knowledge"}
+{"category": "economics-systems", "topic": "the tragedy of the commons and the governance of shared resources", "length": "long", "slug": "the-tragedy-of-the-commons-and-the-governance-of-shared-resources"}
+{"category": "economics-systems", "topic": "creative destruction and the dynamics of capitalist renewal", "length": "short", "slug": "creative-destruction-and-the-dynamics-of-capitalist-renewal"}
+{"category": "economics-systems", "topic": "information asymmetry and the market for lemons", "length": "short", "slug": "information-asymmetry-and-the-market-for-lemons"}
+{"category": "economics-systems", "topic": "network effects and the economics of winner-take-all markets", "length": "long", "slug": "network-effects-and-the-economics-of-winner-take-all-markets"}
+{"category": "economics-systems", "topic": "inflation expectations and the credibility of central banks", "length": "long", "slug": "inflation-expectations-and-the-credibility-of-central-banks"}
+{"category": "economics-systems", "topic": "universal basic income and the decoupling of work from survival", "length": "long", "slug": "universal-basic-income-and-the-decoupling-of-work-from-survival"}
+{"category": "medicine-public-health", "topic": "antibiotic resistance and the evolutionary arms race", "length": "long", "slug": "antibiotic-resistance-and-the-evolutionary-arms-race"}
+{"category": "medicine-public-health", "topic": "vaccine hesitancy and the erosion of herd immunity", "length": "short", "slug": "vaccine-hesitancy-and-the-erosion-of-herd-immunity"}
+{"category": "medicine-public-health", "topic": "the obesity epidemic and the obesogenic environment", "length": "long", "slug": "the-obesity-epidemic-and-the-obesogenic-environment"}
+{"category": "medicine-public-health", "topic": "organ transplantation and the ethics of scarcity", "length": "short", "slug": "organ-transplantation-and-the-ethics-of-scarcity"}
+{"category": "medicine-public-health", "topic": "aging, senescence, and the biology of longevity", "length": "long", "slug": "aging-senescence-and-the-biology-of-longevity"}
+{"category": "medicine-public-health", "topic": "the social determinants of health and the geography of disease", "length": "short", "slug": "the-social-determinants-of-health-and-the-geography-of-disease"}
+{"category": "medicine-public-health", "topic": "mental health screening and the medicalization of distress", "length": "short", "slug": "mental-health-screening-and-the-medicalization-of-distress"}
+{"category": "literature-cultural-theory", "topic": "the unreliable narrator and the politics of perspective", "length": "short", "slug": "the-unreliable-narrator-and-the-politics-of-perspective"}
+{"category": "literature-cultural-theory", "topic": "the bildungsroman and the narrative of self-formation", "length": "long", "slug": "the-bildungsroman-and-the-narrative-of-self-formation"}
+{"category": "literature-cultural-theory", "topic": "gothic fiction and the return of the repressed", "length": "long", "slug": "gothic-fiction-and-the-return-of-the-repressed"}
+{"category": "literature-cultural-theory", "topic": "the dystopian novel and the rehearsal of catastrophe", "length": "short", "slug": "the-dystopian-novel-and-the-rehearsal-of-catastrophe"}
+{"category": "literature-cultural-theory", "topic": "intertextuality and the web of literary debt", "length": "long", "slug": "intertextuality-and-the-web-of-literary-debt"}
+{"category": "literature-cultural-theory", "topic": "the epic and the formation of cultural memory", "length": "short", "slug": "the-epic-and-the-formation-of-cultural-memory"}
+{"category": "law-and-jurisprudence", "topic": "strict liability and the allocation of unavoidable risk", "length": "short", "slug": "strict-liability-and-the-allocation-of-unavoidable-risk"}
+{"category": "law-and-jurisprudence", "topic": "natural law and the moral foundations of legal authority", "length": "long", "slug": "natural-law-and-the-moral-foundations-of-legal-authority"}
+{"category": "law-and-jurisprudence", "topic": "the exclusionary rule and the price of constitutional rights", "length": "short", "slug": "the-exclusionary-rule-and-the-price-of-constitutional-rights"}
+{"category": "law-and-jurisprudence", "topic": "precedent, stare decisis, and the weight of the past", "length": "long", "slug": "precedent-stare-decisis-and-the-weight-of-the-past"}
+{"category": "law-and-jurisprudence", "topic": "the insanity defense and the boundaries of culpability", "length": "short", "slug": "the-insanity-defense-and-the-boundaries-of-culpability"}
+{"category": "law-and-jurisprudence", "topic": "intellectual property and the enclosure of ideas", "length": "long", "slug": "intellectual-property-and-the-enclosure-of-ideas"}
+{"category": "art-architecture-design", "topic": "brutalism and the moral honesty of raw concrete", "length": "short", "slug": "brutalism-and-the-moral-honesty-of-raw-concrete"}
+{"category": "art-architecture-design", "topic": "the gothic cathedral and the engineering of transcendence", "length": "long", "slug": "the-gothic-cathedral-and-the-engineering-of-transcendence"}
+{"category": "art-architecture-design", "topic": "negative space and the composition of absence", "length": "short", "slug": "negative-space-and-the-composition-of-absence"}
+{"category": "art-architecture-design", "topic": "the readymade and the redefinition of the art object", "length": "long", "slug": "the-readymade-and-the-redefinition-of-the-art-object"}
+{"category": "art-architecture-design", "topic": "typography and the invisible craft of reading", "length": "short", "slug": "typography-and-the-invisible-craft-of-reading"}
+{"category": "art-architecture-design", "topic": "the garden as a designed landscape of meaning", "length": "long", "slug": "the-garden-as-a-designed-landscape-of-meaning"}
+{"category": "art-architecture-design", "topic": "perspective and the conquest of pictorial depth", "length": "short", "slug": "perspective-and-the-conquest-of-pictorial-depth"}
+{"category": "education-and-pedagogy", "topic": "spaced repetition and the engineering of durable memory", "length": "short", "slug": "spaced-repetition-and-the-engineering-of-durable-memory"}
+{"category": "education-and-pedagogy", "topic": "the hidden curriculum and the transmission of social order", "length": "long", "slug": "the-hidden-curriculum-and-the-transmission-of-social-order"}
+{"category": "education-and-pedagogy", "topic": "constructivism and the learner as builder of knowledge", "length": "short", "slug": "constructivism-and-the-learner-as-builder-of-knowledge"}
+{"category": "education-and-pedagogy", "topic": "standardized testing and the measurement of learning", "length": "long", "slug": "standardized-testing-and-the-measurement-of-learning"}
+{"category": "education-and-pedagogy", "topic": "the zone of proximal development and scaffolded growth", "length": "short", "slug": "the-zone-of-proximal-development-and-scaffolded-growth"}
+{"category": "cognitive-science-neuroscience", "topic": "predictive coding and the brain as inference machine", "length": "long", "slug": "predictive-coding-and-the-brain-as-inference-machine"}
+{"category": "cognitive-science-neuroscience", "topic": "mirror neurons and the neuroscience of imitation", "length": "short", "slug": "mirror-neurons-and-the-neuroscience-of-imitation"}
+{"category": "cognitive-science-neuroscience", "topic": "working memory and the bottleneck of conscious thought", "length": "long", "slug": "working-memory-and-the-bottleneck-of-conscious-thought"}
+{"category": "cognitive-science-neuroscience", "topic": "synaptic pruning and the sculpting of the developing brain", "length": "short", "slug": "synaptic-pruning-and-the-sculpting-of-the-developing-brain"}
+{"category": "cognitive-science-neuroscience", "topic": "the binding problem and the unity of perception", "length": "long", "slug": "the-binding-problem-and-the-unity-of-perception"}
+{"category": "cognitive-science-neuroscience", "topic": "place cells, grid cells, and the brain's inner map", "length": "short", "slug": "place-cells-grid-cells-and-the-brain-s-inner-map"}
+{"category": "linguistics-and-language", "topic": "the sapir-whorf hypothesis and the shaping of thought by language", "length": "long", "slug": "the-sapir-whorf-hypothesis-and-the-shaping-of-thought-by-language"}
+{"category": "linguistics-and-language", "topic": "code-switching and the negotiation of identity in speech", "length": "short", "slug": "code-switching-and-the-negotiation-of-identity-in-speech"}
+{"category": "linguistics-and-language", "topic": "language death and the silencing of linguistic diversity", "length": "long", "slug": "language-death-and-the-silencing-of-linguistic-diversity"}
+{"category": "linguistics-and-language", "topic": "sign language and the grammar of the visual modality", "length": "short", "slug": "sign-language-and-the-grammar-of-the-visual-modality"}
+{"category": "linguistics-and-language", "topic": "semantic change and the drift of word meaning", "length": "short", "slug": "semantic-change-and-the-drift-of-word-meaning"}
+{"category": "linguistics-and-language", "topic": "the comparative method and the reconstruction of lost languages", "length": "long", "slug": "the-comparative-method-and-the-reconstruction-of-lost-languages"}
+{"category": "religion-and-theology", "topic": "ritual, repetition, and the making of sacred time", "length": "short", "slug": "ritual-repetition-and-the-making-of-sacred-time"}
+{"category": "religion-and-theology", "topic": "the axial age and the simultaneous birth of world religions", "length": "long", "slug": "the-axial-age-and-the-simultaneous-birth-of-world-religions"}
+{"category": "religion-and-theology", "topic": "iconoclasm and the dispute over sacred images", "length": "short", "slug": "iconoclasm-and-the-dispute-over-sacred-images"}
+{"category": "religion-and-theology", "topic": "pilgrimage and the geography of the holy", "length": "short", "slug": "pilgrimage-and-the-geography-of-the-holy"}
+{"category": "religion-and-theology", "topic": "secularization and the disenchantment of the modern world", "length": "long", "slug": "secularization-and-the-disenchantment-of-the-modern-world"}
+{"category": "religion-and-theology", "topic": "scriptural canon and the politics of inclusion", "length": "short", "slug": "scriptural-canon-and-the-politics-of-inclusion"}
+{"category": "stem", "topic": "the halting problem and the limits of computation", "length": "short", "slug": "the-halting-problem-and-the-limits-of-computation"}
